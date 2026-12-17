@@ -49,9 +49,9 @@ const styles = StyleSheet.create({
     fontSize: 14,
     color: '#3c87f7',
   },
-  code: {
-    fontFamily: Fonts.mono,
-    fontWeight: Platform.select({ android: 700 }) ?? 500,
-    fontSize: 12,
-  },
+ code: {
+  fontFamily: 'monospace',
+  fontWeight: Platform.select({ android: '700' }) ?? '500',
+  fontSize: 12,
+},
 });
